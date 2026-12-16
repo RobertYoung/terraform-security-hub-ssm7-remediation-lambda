@@ -36,5 +36,9 @@
     "remediation"
   ],
   "author": "iamrobertyoung",
-  "license": "MIT"
+  "license": "MIT",
+  "resolutions": {
+    "glob": "^14.0.6",
+    "**/test-exclude/minimatch": "^11.0.8"
+  }
 }
